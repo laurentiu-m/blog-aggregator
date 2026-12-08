@@ -1,0 +1,25 @@
+# Compiled Go binaries (including when running `go build`)
+gator
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage files
+*.test
+*.out
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Config & environment files (in case you ever copy .gatorconfig.json or .env into the repo)
+.gatorconfig.json
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
